@@ -31,12 +31,10 @@
 
 > These were the results;
 
->ERR775998.sra  ERR775998_1.fastq  ERR775998_2.fastq  NC_000913.2
-
->ERR775999.sra  ERR775999_1.fastq  ERR775999_2.fastq  NC_000913.2
-
->ERR776000.sra  ERR776000_1.fastq  ERR776000_2.fastq  NC_000913.2
-
->ERR776001.sra  ERR776001_1.fastq  ERR776001_2.fastq  NC_000913.2
-
->ERR776002.sra  ERR776002_1.fastq  ERR776002_2.fastq  NC_000913.2
+ |Downloaded file|  R1               |    R2                |Other file    |
+ |---------------|-------------------|----------------------|--------------|                                  
+ |ERR775998.sra  |  ERR775998_1.fastq|    ERR775998_2.fastq |   NC_000913.2|
+ |ERR775999.sra  | ERR775999_1.fastq |   ERR775999_2.fastq  |   NC_000913.2|
+ |ERR776000.sra  |  ERR776000_1.fastq|    ERR776000_2.fastq |  NC_000913.2 |
+ |ERR776001.sra  | ERR776001_1.fastq |   ERR776001_2.fastq  |   NC_000913.2|
+ |ERR776002.sra  | ERR776002_1.fastq |   ERR776002_2.fastq  |  NC_000913.2 |
