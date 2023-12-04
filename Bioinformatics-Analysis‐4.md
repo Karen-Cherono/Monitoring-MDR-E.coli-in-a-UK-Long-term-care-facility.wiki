@@ -1,0 +1,2 @@
+#  Multi-Locus Sequence Typing
+MLST is a molecular biology technique used in microbiology and genetics to identify and classify microorganisms. It involves comparing the genotypes of multiple loci (genetic regions) within a population or among different populations.
