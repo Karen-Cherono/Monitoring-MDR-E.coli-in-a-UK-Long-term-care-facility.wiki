@@ -32,3 +32,17 @@
      echo completed screening 
 
      done 
+
+## Results
+
+   |contigs000.fa  |contigs001.fa  |contigs002.fa  |contigs998.fa | contigs999.fa|
+   |---------------|---------------|----------------|--------------|-------------|
+  | dfrA17 +          |sul 1  -      | sul 1 +     |   blaCTX-M 15 +|    dfrA17 + |      
+  | aadA5            | dfrA17 -      | dfrA17+      |  aac(6')-ib-cr + |  mph(A) +|
+  | catB3 +          | mph(A) -      | aadA5 +      |  catB3 - |         catB3 -|        
+  | tet(A)-           |qacEdeltal -   | blaOXA-1b -  |    dfrA17 -|         blaOXA-1 -|         
+   |sul1 -           | aadA5 +        | qacE +       | qacE  + |          tet(A)+|
+  | qacEdeltal -     | blaCTX-M 15 -  |              |          |          qacE +|
+  | aac(6')-ib-cr5 - | aac(6')-ib-cr - |             |           |         sul 1 +|
+  | blaOXA-1 +       | catB3  +        |             |           |                |                                                                
+
