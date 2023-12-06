@@ -52,7 +52,7 @@
 # abritAMR
 > abritAMR is a pipeline for the characterisation and reporting of AMR determinants from bacterial sequences, adapting the AMRFinderPlus tool and database for use in clinical and public health microbiology.
 >To install this tool we used the commands; `conda create -n abritamr`, `conda env list`, `conda install -c bionda abritamr` and `conda list`.
-> > ## To run we used a script named miniprojectabritamr.sh i.e
+> > To run we used a script named miniprojectabritamr.sh i.e
 #!/bin/bash
 
 #created_by_Dennis_and_Karen
