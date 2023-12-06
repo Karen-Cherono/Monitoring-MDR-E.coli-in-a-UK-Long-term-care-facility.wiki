@@ -89,7 +89,7 @@ done
 
 done
 
-Results
+# Results
 Virulence genes 
 
 |contigs 01.fa         |contigs 02.fa              |contigs 03.fa              | contigs 04.fa                       | contigs 05.fa               |
