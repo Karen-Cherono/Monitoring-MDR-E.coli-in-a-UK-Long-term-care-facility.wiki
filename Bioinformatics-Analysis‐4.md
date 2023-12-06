@@ -1,7 +1,7 @@
 #  Multi-Locus Sequence Typing
 MLST is a molecular biology technique used in microbiology and genetics to identify and classify microorganisms. It involves comparing the genotypes of multiple loci (genetic regions) within a population or among different populations.
 > We used the tool mlst to classify our sequences. 
->To install the tool we used the commands `conda create -n mlst mlst` `conda activate mlst` and `conda list mlst`.
+>To install the tool we used the commands `conda install -c bioconda mlst mlst` `conda activate mlst` and `conda list mlst`.
 
 >>To run mlst we used a for-loop in a script called secondmlstscript.sh but first we used the commands `mv contigs.fa contigs002.fa` and            
   `cp contigs002.fa /home/karencherono/Bioinformatics-miniproject/contigs` to rename or contigs in order to uniquely identify them and then copied 
