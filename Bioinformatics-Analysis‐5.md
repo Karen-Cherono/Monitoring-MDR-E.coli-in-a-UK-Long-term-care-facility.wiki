@@ -90,6 +90,8 @@ done
 done
 
 Results
+Virulence genes 
+
 |contigs 01.fa         |contigs 02.fa              |contigs 03.fa              | contigs 04.fa                       | contigs 05.fa               |
 |----------------------|---------------------------|---------------------------|-------------------------------------|------------------------------|
 |Metal eg  arsC        |Virulence eg  iss,iucB,ybtP|Virulence eg iha,nfaE,papA |Virulence eg  iha,iucB,iucD,nfaE,ybtQ |Virulence eg iucC,iucD,nfaE,papA,ybtQ
