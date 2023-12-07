@@ -26,7 +26,7 @@
 
             echo completed splitting
 
-done
+            done
 
 > These were the results;
 
