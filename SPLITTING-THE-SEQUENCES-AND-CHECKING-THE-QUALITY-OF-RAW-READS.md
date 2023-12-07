@@ -1,33 +1,32 @@
 # Splitting the sequences
->Illumina sequencers generate two types of sequencing reads: single-read and paired-end sequencing. Single-read sequencing involves sequencing DNA fragments from one end only, while paired-end sequencing sequences both ends of a DNA fragment. Paired-end sequencing is particularly useful for easier analysis of rearrangements, novel transcripts, and more. The paper used paired-end sequencing.
+>Illumina sequencers generate two types of sequencing reads single-read and paired-end. Single-read involves sequencing DNA fragments from only one end, while paired-end from both ends of a DNA fragment. Paired-end is particularly useful for detecting genomic rearrangements, such as insertions, deletions, and inversions. The paper used paired-end sequencing.
 
 >To split the sequences into forward and reverse reads we used a for-loop in a script called splitscript.sh i.e
 
-`#!/bin/bash`
+         
+            #!/bin/bash
 
-`#created_by_Karen_and_Dennis`
+            #created_by_Dennis_and_Karen
 
-`#03_12_23`
+            #03_12_23
 
-`#splitting_illumina_reads`
+            #splitting_illumina_reads
 
-`#bin/bash`
+            cd ./
 
-`cd ./`
+            for s in ERR775998 ERR775999 ERR776000 ERR776001 ERR776002
 
-`for s in ERR775998 ERR775999 ERR776000 ERR776001 ERR776002`
+            do
 
-`do`
+            cd $s
 
-`cd $s`
+            fasterq-dump *.sra
 
-`fasterq-dump *.sra`
+            cd ../
 
-`cd ../`
+            echo completed splitting
 
-`echo completed splitting`
-
-`done`
+done
 
 > These were the results;
 
