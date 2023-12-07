@@ -50,44 +50,46 @@
 
 
 # abritAMR
+
 > abritAMR is a pipeline for the characterisation and reporting of AMR determinants from bacterial sequences, adapting the AMRFinderPlus tool and database for use in clinical and public health microbiology.
 >To install this tool we used the commands; `conda create -n abritamr`, `conda env list`, `conda install -c bionda abritamr` and `conda list`.
 > > To run we used a script named miniprojectabritamr.sh i.e
-#!/bin/bash
 
-#created_by_Dennis_and_Karen
+`#!/bin/bash`
 
-#06_12_23
+`#created_by_Dennis_and_Karen`
 
-#amrscreening_script
+`#06_12_23`
 
-#bin/bash
+`#amrscreening_script`
 
-cd ./
+`#bin/bash`
 
-for a in ERR775973 ERR775974 ERR775975 ERR775976 ERR776020
+`cd ./`
 
-do
+`for a in ERR775973 ERR775974 ERR775975 ERR775976 ERR776020`
 
-cd $a
+`do`
 
-cd assembled_data
+`cd $a`
 
-for b in *contigs.fa
+`cd assembled_data`
 
-do
+`for b in *contigs.fa`
 
-abritamr run -c $b >> amrresults.tsv
+`do`
 
-cd ../
+`abritamr run -c $b >> amrresults.tsv`
 
-cd ../
+`cd ../`
 
-echo completed screening
+`cd ../`
 
-done
+`echo completed screening`
 
-done
+`done`
+
+
 
 # Results
 Virulence genes 
